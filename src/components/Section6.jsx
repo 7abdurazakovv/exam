@@ -1,23 +1,26 @@
 import React from "react";
+import avatar1 from "../assets/avatar-1.png";
+import avatar2 from "../assets/avatar-2.png";
+import avatar3 from "../assets/avatar-3.png";
 
 const testimonials = [
   {
     name: "Sarah Johnson",
     role: "Travel Enthusiast",
     text: "Travox made our honeymoon absolutely perfect. Every detail was handled with care and professionalism.",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop",
+    avatar: avatar1,
   },
   {
     name: "Michael Chen",
     role: "Adventure Seeker",
     text: "The tour packages are incredible value. We discovered places we never would have found on our own.",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop",
+    avatar: avatar2,
   },
   {
     name: "Emma Williams",
     role: "Family Traveler",
     text: "Booking was seamless and the customer support team was always available. Highly recommend Travox!",
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop",
+    avatar: avatar3,
   },
 ];
 

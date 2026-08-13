@@ -1,5 +1,13 @@
 import React, { useState } from "react";
 import TourCard from "./TourCard";
+import tour1 from "../assets/tour-1.png";
+import tour2 from "../assets/tour-2.png";
+import tour3 from "../assets/tour-3.png";
+import tour4 from "../assets/tour-4.png";
+import tour5 from "../assets/tour-5.png";
+import tour6 from "../assets/tour-6.png";
+import tour7 from "../assets/tour-7.png";
+import tour8 from "../assets/tour-8.png";
 
 const categories = [
   { id: "all", label: "All", icon: "🏠" },
@@ -14,8 +22,7 @@ const categories = [
 const tours = [
   {
     id: 1,
-    image:
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=500&h=350&fit=crop",
+    image: tour1,
     title: "Two Hour Walking Tour Of Manhattan",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -28,8 +35,7 @@ const tours = [
   },
   {
     id: 2,
-    image:
-      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=350&fit=crop",
+    image: tour2,
     title: "American Parks Trail End Rapid City Express",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -42,8 +48,7 @@ const tours = [
   },
   {
     id: 3,
-    image:
-      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=500&h=350&fit=crop",
+    image: tour3,
     title: "Modern Multi Story Beach Resort Experience",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -56,8 +61,7 @@ const tours = [
   },
   {
     id: 4,
-    image:
-      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=500&h=350&fit=crop",
+    image: tour4,
     title: "Two Hour Walking Tour Of Manhattan",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -70,8 +74,7 @@ const tours = [
   },
   {
     id: 5,
-    image:
-      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=500&h=350&fit=crop",
+    image: tour5,
     title: "Two Hour Walking Tour Of Manhattan",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -85,8 +88,7 @@ const tours = [
   },
   {
     id: 6,
-    image:
-      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500&h=350&fit=crop",
+    image: tour6,
     title: "Two Hour Walking Tour Of Manhattan",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -99,8 +101,7 @@ const tours = [
   },
   {
     id: 7,
-    image:
-      "https://images.unsplash.com/photo-1506928032179-814988377818?w=500&h=350&fit=crop",
+    image: tour7,
     title: "Two Hour Walking Tour Of Manhattan",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",
@@ -113,8 +114,7 @@ const tours = [
   },
   {
     id: 8,
-    image:
-      "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500&h=350&fit=crop",
+    image: tour8,
     title: "Two Hour Walking Tour Of Manhattan",
     location: "51 Dekor Land, Thailand",
     duration: "4 Days",

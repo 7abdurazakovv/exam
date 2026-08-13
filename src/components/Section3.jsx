@@ -1,4 +1,7 @@
 import React from "react";
+import discover1 from "../assets/discover-1.png";
+import discover2 from "../assets/discover-2.png";
+import discover3 from "../assets/discover-3.png";
 
 const features = [
   {
@@ -69,12 +72,12 @@ function Section3() {
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&h=650&fit=crop"
+                src={discover1}
                 alt="Beach aerial view"
                 className="h-[480px] w-72 rounded-3xl object-cover shadow-xl md:w-80"
               />
               <img
-                src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=300&h=300&fit=crop"
+                src={discover2}
                 alt="Couple by the water"
                 className="absolute -bottom-6 -left-16 h-44 w-44 rounded-2xl border-4 border-white object-cover shadow-lg md:-left-20 md:h-52 md:w-52"
               />
@@ -93,7 +96,7 @@ function Section3() {
           <div className="grid md:grid-cols-2">
             <div className="relative min-h-[280px]">
               <img
-                src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=700&h=400&fit=crop"
+                src={discover3}
                 alt="Tropical beach"
                 className="h-full w-full object-cover"
               />

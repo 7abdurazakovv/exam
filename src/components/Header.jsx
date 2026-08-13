@@ -1,6 +1,6 @@
 import React from "react";
 import logo from "../assets/trafox.logo.png";
-import HeaderTelefon from "../assets/telefon.png";
+import HeaderTelefon from "../assets/Telefon.png";
 import Savatcha from "../assets/Savatcha.png";
 
 const navLinks = ["Home", "Features", "Pages", "Blogs", "Contact"];

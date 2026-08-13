@@ -1,10 +1,11 @@
 import React from "react";
+import promoBanner from "../assets/promo-banner.png";
 
 function Section5() {
   return (
     <section className="relative flex min-h-[520px] items-end justify-center overflow-hidden pb-20">
       <img
-        src="https://images.unsplash.com/photo-1502680390469-be75c86b6360?w=1600&h=700&fit=crop"
+        src={promoBanner}
         alt="Ocean wave"
         className="absolute inset-0 h-full w-full object-cover"
       />

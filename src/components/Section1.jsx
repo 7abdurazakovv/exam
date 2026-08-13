@@ -1,5 +1,9 @@
 import React, { useState } from "react";
 import logo from "../assets/trafox.logo.png";
+import gallery1 from "../assets/gallery-1.png";
+import gallery2 from "../assets/gallery-2.png";
+import gallery3 from "../assets/gallery-3.png";
+import gallery4 from "../assets/gallery-4.png";
 
 const tabs = [
   { id: "car", label: "Car Rentals", icon: "🚗" },
@@ -10,12 +14,7 @@ const tabs = [
   { id: "tours", label: "Tours", icon: "📷" },
 ];
 
-const galleryImages = [
-  "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=400&h=300&fit=crop",
-  "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=300&fit=crop",
-  "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop",
-  "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop",
-];
+const galleryImages = [gallery1, gallery2, gallery3, gallery4];
 
 function Section1() {
   const [activeTab, setActiveTab] = useState("car");

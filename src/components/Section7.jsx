@@ -1,9 +1,11 @@
 import React from "react";
+import blog1 from "../assets/blog-1.png";
+import blog2 from "../assets/blog-2.png";
+import blog3 from "../assets/blog-3.png";
 
 const articles = [
   {
-    image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=500&fit=crop",
+    image: blog1,
     category: "Spiritual & Wellness",
     title: "Coastal Cruise: Seaside Tours For Beach Buffs",
     date: "15th Jan, 2025",
@@ -11,8 +13,7 @@ const articles = [
     featured: true,
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=300&h=200&fit=crop",
+    image: blog2,
     category: "Spiritual & Wellness",
     title: "Coastal Cruise: Seaside Tours For Beach Buffs",
     date: "15th Jan, 2025",
@@ -20,8 +21,7 @@ const articles = [
     featured: false,
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=300&h=200&fit=crop",
+    image: blog3,
     category: "Spiritual & Wellness",
     title: "Coastal Cruise: Seaside Tours For Beach Buffs",
     date: "15th Jan, 2025",
@@ -111,5 +111,5 @@ function Section7() {
     </section>
   );
 }
-WD
+
 export default Section7;

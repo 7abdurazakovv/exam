@@ -1,27 +1,27 @@
 import React from "react";
+import dest1 from "../assets/dest-1.png";
+import dest2 from "../assets/dest-2.png";
+import dest3 from "../assets/dest-3.png";
+import dest4 from "../assets/dest-4.png";
 
 const destinations = [
   {
-    image:
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400&h=280&fit=crop",
+    image: dest1,
     tours: "1 Tour",
     country: "France",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=400&h=280&fit=crop",
+    image: dest2,
     tours: "1 Tour",
     country: "Italy",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1496442226666-8d0d0e62e049?w=400&h=280&fit=crop",
+    image: dest3,
     tours: "2 Tours",
     country: "United States",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=400&h=280&fit=crop",
+    image: dest4,
     tours: "2 Tours",
     country: "Japan",
   },
